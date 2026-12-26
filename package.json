@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@babel/polyfill": "^7.12.1",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "cli-progress": "^3.8.2",
     "commander": "^6.2.0",
     "dotenv": "^8.2.0"
@@ -22,7 +22,7 @@
     "lint": "eslint src"
   },
   "devDependencies": {
-    "@babel/cli": "^8.0.1",
+    "@babel/cli": "^8.1.8",
     "@babel/core": "^8.0.1",
     "@babel/preset-env": "^8.0.2",
     "babel-plugin-source-map-support": "^2.1.3",
